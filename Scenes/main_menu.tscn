@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://qpih5hl3g2ke"]
+
+[ext_resource type="Script" uid="uid://clyf6fxvbbarx" path="res://main_menu.gd" id="1_28flt"]
+[ext_resource type="Texture2D" uid="uid://d0tfhmulck7lx" path="res://assets/background.png" id="2_48xlc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_07orm"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+expand_margin_left = 26.0
+expand_margin_top = 20.0
+expand_margin_right = 26.0
+expand_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gc083"]
+bg_color = Color(1, 1, 1, 1)
+border_blend = true
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+expand_margin_left = 26.0
+expand_margin_top = 20.0
+expand_margin_right = 26.0
+expand_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_28flt"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+expand_margin_left = 26.0
+expand_margin_top = 20.0
+expand_margin_right = 26.0
+expand_margin_bottom = 20.0
+
+[node name="MainMenu" type="Control" unique_id=19022418]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_28flt")
+
+[node name="Background" type="TextureRect" parent="." unique_id=936505157]
+layout_mode = 0
+offset_left = -100.0
+offset_top = -101.99999
+offset_right = 1700.0
+offset_bottom = 1098.0
+scale = Vector2(0.81210613, 0.7667402)
+texture = ExtResource("2_48xlc")
+
+[node name="Title" type="Label" parent="." unique_id=1074031005]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 108.0
+offset_top = 67.0
+offset_right = 1172.0
+offset_bottom = 181.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 129
+text = "Wings Against Time"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1076951545]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 262.0
+offset_right = 793.0
+offset_bottom = 618.0
+theme_override_constants/separation = 65
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1272466208]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 0.5019608)
+theme_override_font_sizes/font_size = 200
+theme_override_styles/normal = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_07orm")
+theme_override_styles/focus = SubResource("StyleBoxFlat_07orm")
+text = "Play"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=1482115367]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 0.5019608)
+theme_override_font_sizes/font_size = 200
+theme_override_styles/normal = SubResource("StyleBoxFlat_gc083")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_28flt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_28flt")
+text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

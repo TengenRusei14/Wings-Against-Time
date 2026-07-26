@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bw1yiylad2k8b"]
+
+[ext_resource type="Script" uid="uid://cyn60cchcpxfn" path="res://Scenes/bird.gd" id="1_dnvpi"]
+[ext_resource type="Texture2D" uid="uid://temy7aih3d1u" path="res://assets/bird-1.png" id="1_mcegt"]
+[ext_resource type="PackedScene" uid="uid://r5fjgmuxi8ni" path="res://Scenes/bullet.tscn" id="2_dnvpi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_07orm"]
+radius = 23.021729
+
+[node name="Bird" type="CharacterBody2D" unique_id=638894263]
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_dnvpi")
+bullet_scene = ExtResource("2_dnvpi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1416193273]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_mcegt")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1132323802]
+position = Vector2(3, -1)
+shape = SubResource("CircleShape2D_07orm")

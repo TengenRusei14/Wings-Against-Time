@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bofrrycam8w2m"]
+
+[ext_resource type="Script" uid="uid://c23b5ornkpl3u" path="res://Scenes/enemy_bird.gd" id="1_q7byh"]
+[ext_resource type="Texture2D" uid="uid://d1jc7b3vbn2t4" path="res://assets/_Main Little BIrd Spritesheet.png" id="2_q7byh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7byh"]
+atlas = ExtResource("2_q7byh")
+region = Rect2(0, 303, 65, 101)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gc083"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7byh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_07orm"]
+radius = 23.086792
+
+[node name="EnemyBird" type="CharacterBody2D" unique_id=2134036042 groups=["enemy"]]
+scale = Vector2(1.1, 1.1)
+script = ExtResource("1_q7byh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=620508724]
+scale = Vector2(2.089, 2)
+sprite_frames = SubResource("SpriteFrames_gc083")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1473061889]
+position = Vector2(6, -1)
+shape = SubResource("CircleShape2D_07orm")
