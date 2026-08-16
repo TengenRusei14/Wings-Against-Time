@@ -69,7 +69,6 @@ autostart = true
 
 [node name="GameOverMenu" type="CanvasLayer" parent="." unique_id=279084431]
 process_mode = 2
-visible = false
 
 [node name="Panel" type="Panel" parent="GameOverMenu" unique_id=1609766486]
 offset_left = -27.0
@@ -207,7 +206,7 @@ theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_gc083")
 theme_override_styles/focus = SubResource("StyleBoxFlat_gc083")
 text = "Main Menu"
 
-[connection signal="pressed" from="GameOverMenu/VBoxContainer/RetryButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="GameOverMenu/VBoxContainer/RetryButton" to="." method="_on_retry_button_pressed"]
 [connection signal="pressed" from="GameOverMenu/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
 [connection signal="pressed" from="PauseMenu/VBoxContainer/ResumeButton" to="." method="_on_resume_button_pressed"]
 [connection signal="pressed" from="PauseMenu/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
