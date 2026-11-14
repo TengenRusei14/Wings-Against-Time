@@ -69,6 +69,7 @@ autostart = true
 
 [node name="GameOverMenu" type="CanvasLayer" parent="." unique_id=279084431]
 process_mode = 2
+visible = false
 
 [node name="Panel" type="Panel" parent="GameOverMenu" unique_id=1609766486]
 offset_left = -27.0

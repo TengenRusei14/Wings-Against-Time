@@ -1,0 +1,12 @@
+extends Node
+jfdhfhjfdjhfdjhfd
+fhfhjfdhjfdhjfdhjhjfdhfdhjfdhjfd
+fdkjfdkjfdkjfdjkfdjkfdkjfdjkfdjkfdjkfdjfdjk
+fdnfdnfdhfdufdjfdjfdjkfdkjfdnfenmwwjkdjkdskjds
+dsmndsjdsjhdshdsndkjdsfkjfdjkfdnmehehfensdnmdsnmds
+nmeskjessndsndshjfdshjfdsnfdsnmdfsnmds
+dsmndsnmds
+get_orphan_node_ids()
+dsjhdsdshdshj
+
+dsjdsjdshdsndsndshjdds
